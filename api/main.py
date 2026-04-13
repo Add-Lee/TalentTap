@@ -1,6 +1,8 @@
 import sys, os, hashlib, pathlib
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
+from dotenv import load_dotenv
+load_dotenv(pathlib.Path(__file__).parent.parent / ".env")
 
 from fastapi import FastAPI, HTTPException, Query, UploadFile, File
 from fastapi.responses import FileResponse
@@ -93,8 +95,8 @@ def mark_visited(body: VisitedBody):
 
 @app.get("/api/announcements")
 def list_announcements(
-    search:   Optional[str] = Query(None),
-    approach: Optional[str] = Query(None),
+    search:   str | None = Query(None),
+    approach: str | None = Query(None),
     limit:    int            = Query(100, ge=1, le=200),
     offset:   int            = Query(0,   ge=0),
 ):

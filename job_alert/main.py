@@ -2,6 +2,10 @@
 import os
 import time
 import logging
+import pathlib
+
+from dotenv import load_dotenv
+load_dotenv(pathlib.Path(__file__).parent.parent / ".env")
 
 from . import rules, service, db, watcher, user_config
 from .config import (
