@@ -1,0 +1,58 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Secrets / environment
+.env
+.env.*
+*.env
+secrets.py
+credentials.py
+
+# Database
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+pg_dump/
+db_backup/
+
+# Runtime config (user-specific, not project defaults)
+scraper_config.json
+
+# Logs
+logs/*.log
+*.log
+
+# CV uploads (user files, potentially sensitive)
+cv_uploads/
+
+# Debug artifacts
+watcher_debug.*
+watcher_api_debug.*
+linkedin_*_debug.html
+vendor/linkedin_*_debug.html
+
+# Vendor — local patches and third-party library (not published)
+vendor/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
